@@ -9,10 +9,5 @@ I am an Integrated M.Tech Software Engineering student at Vellore Institute of T
 - **Data Science & ML:** Scikit-learn, XGBoost, Isolation Forest, Feature Engineering, Optuna, SMOTE
 - **DevOps & MLOps Tools:** Docker, Docker Compose, Git, GitHub, MLflow
 
-## 🚀 Highlighted Project: AnomalyGuard
-
-I recently engineered **AnomalyGuard**, a production-ready fraud and intrusion detection platform that uses unsupervised machine learning to track live network threats via WebSockets.
-👉 Check out the repository below!
-
 ---
 📬 **Let's Connect:** [LinkedIn](https://linkedin.com/in/barath-dharmaraj) | 📧 barathdp@gmail.com
